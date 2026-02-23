@@ -1,0 +1,27 @@
+# Ignore raw datasets
+data/raw/*
+data/bronze/*
+data/gold/*
+parquet_output/*
+
+# Allow folder structure to remain
+!data/raw/.gitkeep
+!data/bronze/.gitkeep
+
+# Ignore Spark outputs
+parquet_output/*
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment files
+.env
+.venv
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
